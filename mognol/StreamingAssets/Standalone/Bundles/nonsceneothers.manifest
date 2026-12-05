@@ -1,0 +1,246 @@
+ManifestFileVersion: 0
+CRC: 3512512088
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b6864c3c252a41a8631db07860e2f316
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 6cd965fce29fb9aa5151c50a767ec559
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: df63606162148bb45a429b8a965c0731, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c72c3161dfbfc8d47aba27a6891c7a39, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5b0851e1d7ac8d64e87796ec41e35c39, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 09bf7532303fa3247bb7957c83cf1c13, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a529093252666f147b9b3499f192b9ae, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b1c2dd32a10a047409e74a97eab9581e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5077b4f2b578c5547ba21839d8918004, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 86490f23d0bd805438e241c26567acbc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 34d14f533c05caa4fb69d934e50f9ec9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cef463a36259f0c41a610743a08fa5b0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30eefcd3b9eca72448fc83fda778766f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a49b3ce373fca744aa18cb05d58eb59c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1edc34c4766340c4b8a4f9da986435c7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dea980c53b12e114f9227ce84cb8f9a9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e94be6e574a3f734f83151e324ee51e5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ee3a4dc6d9a98254da02e220bb8600cd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 524fabf6c29abb644906632f488bcc9c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a79504079ded7d64f9501b0b90c45f74, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b5c28867ab23ef543bda4251656bfe35, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 296aef67925c30c43b79b2b421c0fd89, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cb872087446c6aa49a09faa85700cd5c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 010c6d879d1dc3c488e5dd6d5f07957c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 229c1a6936e62b9419d7461250c24a0b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1d77f48908054b24cbab7f89a9419096, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a54f60f935ac08843b0659a544c6fd74, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d73df6caa8f7ee549bf44ab49520c592, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 17685c7b27ab9bd4ab6e699c65537cc9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0ab20d9b5f60fce4f8f158127de23af3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: adf21bdb9506c8d4c9a3179d7e36820a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1767ccdb7e631324e9c0082db222b846, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 75d0020ca2530394db2c7767e3c3e053, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 458f9e3cc3b28b146a9e2b08f7471b79, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d78505ce8126744092d14f05f8fa3b1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 15b4930d7ea534d4f8bccdf753932140, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f333876e263552e49b61618bf5b2b58e, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 195
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 208
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 225
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/Hummer(Game).prefab
+- Assets/_Sources/Materials/Particles/WzExplorationParticle.mat
+- Assets/Bundles/OthersBundle/Particles/TrasherReveal_FX.prefab
+- Assets/_Sources/Models/Colliders/Vehicles/Lada_COLLIDER.FBX
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/Truck(Shop).prefab
+- Assets/Bundles/OthersBundle/CollectionsItem/FoodResourcesCollectionItem.prefab
+- Assets/_Sources/Materials/House/ChemicalTable/WzChemicalTable_AO.mat
+- Assets/_Sources/Textures/AO/House/AmmoTable_AO.png
+- Assets/_Sources/Materials/House/MedicalTable/WzMedicalTableMonitor.mat
+- Assets/_Sources/Materials/House/MedicalTable/WzMedicalTable_AO.mat
+- Assets/_Sources/Animations/Talking/AC_NametagReward.controller
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/HyperTruck(Shop).prefab
+- Assets/_Sources/Models/Vehicles/Shop/Hummer.FBX
+- Assets/_Sources/Models/Colliders/Vehicles/Bike_COLLIDER.FBX
+- Assets/Bundles/OthersBundle/CollectionsItem/ZombieBrain.prefab
+- Assets/_Sources/Textures/AO/House/MedicalTable_MonitorTear.png
+- Assets/_Sources/Textures/UiBundleOthers/Critical/NoticeCritical.png
+- Assets/Bundles/OthersBundle/NameTags/WeaponTableNameTag Variant.prefab
+- Assets/_Sources/Materials/House/ChemicalTable/WzChemicalTableLiquid1.mat
+- Assets/_Sources/Textures/UiBundleOthers/HealthBar/ProgressBarRed.png
+- Assets/Bundles/OthersBundle/Particles/DissolveParticleSmall.prefab
+- Assets/_Sources/Textures/UiBundleOthers/HealthBar/HealthBarRectangle02.png
+- Assets/Bundles/OthersBundle/Particles/DissolveParticleLarge.prefab
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/Hummer(Shop).prefab
+- Assets/Bundles/OthersBundle/NameTags/DialogNameTag Variant.prefab
+- Assets/Bundles/OthersBundle/NameTags/MiniatureNameTag Variant.prefab
+- Assets/Bundles/OthersBundle/Particles/Exploration.prefab
+- Assets/_Sources/Models/Vehicles/Shop/Bike.FBX
+- Assets/Bundles/OthersBundle/NameTags/VehicleNameTag Variant.prefab
+- Assets/_Sources/Animations/Talking/Tweeting/A_TweetBillboardShow.anim
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/WinterMustang(Shop).prefab
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/PoliceCar(Shop).prefab
+- Assets/Bundles/OthersBundle/Tweets/TweetBillboard.prefab
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/PickupTruck(Game).prefab
+- Assets/_Sources/Textures/UiBundleOthers/HealthBar/EnemiHealthBar.png
+- Assets/_Sources/Textures/UINameTags/White-Nametag.png
+- Assets/_Sources/Materials/House/ChemicalTable/WzChemicalTableLiquid3.mat
+- Assets/_Sources/Models/House/MedicalTableModel.FBX
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/Lada(Shop).prefab
+- Assets/_Sources/Textures/AO/House/MedicalTable_AO.png
+- Assets/Bundles/OthersBundle/NameTags/HeroStatueNameTag Variant.prefab
+- Assets/_Sources/Materials/FX/WzTruckShadow.mat
+- Assets/Bundles/OthersBundle/CollectionsItem/ShotgunShellCollectionItem.prefab
+- Assets/_Sources/Animations/Talking/Tweeting/AC_TweetBillboard.controller
+- Assets/Bundles/OthersBundle/CollectionsItem/ZombieBrainCollectionItem.prefab
+- Assets/Bundles/OthersBundle/CollectionsItem/PenguinCollectionItem.prefab
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/Bike(Game).prefab
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/Truck(Game).prefab
+- Assets/Bundles/OthersBundle/CollectionsItem/MedicalFlowerCollectionItem.prefab
+- Assets/Bundles/OthersBundle/NameTags/RealEstateNameTag Variant.prefab
+- Assets/Bundles/OthersBundle/CollectionsItem/EdibleMushroomCollectionItem.prefab
+- Assets/_Sources/Materials/Particles/WzParticleDissolveLarge.mat
+- Assets/_Sources/Models/Particles/DissolveParticle.FBX
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/WinterMustang(Game).prefab
+- Assets/Bundles/OthersBundle/NameTags/BuildingNameTag Variant.prefab
+- Assets/_Sources/Models/House/ChemicalTableModel.FBX
+- Assets/_Sources/Models/Vehicles/Shop/Truck.FBX
+- Assets/_Sources/Materials/House/AmmoTable/WzAmmoTable_AO.mat
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/Bike(Shop).prefab
+- Assets/Bundles/OthersBundle/NameTags/DialogReferenceNameTag Variant.prefab
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/Buggy(Shop).prefab
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/Buggy(Game).prefab
+- Assets/_Sources/Models/Colliders/Vehicles/PoliceCar_COLLIDER.FBX
+- Assets/_Sources/Textures/UiBundleOthers/HealthBar/HealthBarRectangle01.png
+- Assets/_Sources/Models/House/AmmoTableModel.FBX
+- Assets/Bundles/OthersBundle/Tables/AmmoTable.prefab
+- Assets/_Sources/Materials/House/ChemicalTable/WzChemicallTableLiquid2.mat
+- Assets/_Sources/Models/Vehicles/Shop/Lada.FBX
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/PoliceCar(Game).prefab
+- Assets/Bundles/OthersBundle/HealthBars/HealthBar.prefab
+- Assets/Bundles/OthersBundle/Tables/MedicalTable.prefab
+- Assets/_Sources/Models/Colliders/Vehicles/PickupTruck_COLLIDER.FBX
+- Assets/_Sources/Models/Colliders/Vehicles/Truck_COLLIDER.fbx
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/HyperTruck(Game).prefab
+- Assets/Bundles/OthersBundle/NameTags/TraderNameTag Variant.prefab
+- Assets/_Sources/Tweens/WZ2/MiniatureIconPulseTween.asset
+- Assets/Bundles/OthersBundle/CollectionsItem/RadioCollectionItem.prefab
+- Assets/Bundles/OthersBundle/Vehicles/ShopModels/PickupTruck(Shop).prefab
+- Assets/Bundles/OthersBundle/CollectionsItem/ChickenCollectionItem.prefab
+- Assets/Bundles/OthersBundle/NameTags/TableNameTag Variant.prefab
+- Assets/_Sources/Materials/Particles/WzParticleDissolve.mat
+- Assets/_Store/PolygonWestern/Models/SM_Prop_Stick_Bundle_01.fbx
+- Assets/Bundles/OthersBundle/CollectionsItem/WoodSticksCollectionItem.prefab
+- Assets/_Sources/Models/Vehicles/Shop/PoliceCar.FBX
+- Assets/_Sources/Textures/AO/House/MedicalTable_Monitor.png
+- Assets/Bundles/OthersBundle/NameTags/DefaultNameTag Variant.prefab
+- Assets/Bundles/OthersBundle/CollectionsItem/PoisonContainerCollectionItem.prefab
+- Assets/Bundles/OthersBundle/Tables/ChemicalTable.prefab
+- Assets/_Store/PolygonCity/Models/SM_Env_Flower_01.fbx
+- Assets/Bundles/OthersBundle/Particles/DissolveParticleMedium.prefab
+- Assets/Bundles/OthersBundle/CollectionsItem/GasCanCollectionItem.prefab
+- Assets/Bundles/OthersBundle/Vehicles/GameModels/Lada(Game).prefab
+- Assets/Bundles/OthersBundle/NameTags/NameTag.prefab
+- Assets/_Sources/Animations/Talking/A_NametagReward.anim
+- Assets/_Sources/Textures/AO/House/ChemicalTable_AO.png
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/aldaengine
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/nonsceneweaponswoodlands

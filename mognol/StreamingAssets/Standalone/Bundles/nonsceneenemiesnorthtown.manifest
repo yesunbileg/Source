@@ -1,0 +1,178 @@
+ManifestFileVersion: 0
+CRC: 1525669348
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4b6d719904f5225ce350613578d32736
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b28fdec8c74de35550f1c0e157180f5f
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: a1d3d5a0c460fdd478ea76e78e9fe94e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: aa4e59f0f2bcf884bb6562bee241cd26, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c72c3161dfbfc8d47aba27a6891c7a39, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8fd39681c5c40ed459424b1f1d7012f3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 975f0d1249b70714a9a52b1f150a7034, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0eb4b83201b901f42bf7364e68777419, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c739bf32fa7d3814489eeedddf34116d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 76ae0223ea6346647804f23feb503df6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 936338435a5d99f469539f52c9509911, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1edc34c4766340c4b8a4f9da986435c7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d2b213a5905dca545b055f3789d7ddee, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dea980c53b12e114f9227ce84cb8f9a9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7483ee26eebe4fb44a176d6da58c6379, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3728d576d4d03de40a9de1de000746de, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 654c6f07a4bd81e45bbdb95369153b38, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ab291d472a0a0e64c864b3e33f9ddc30, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e70729f7b09947b4896449489f03f744, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f1ae3f287f55eae49a9dcef17d775908, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 305c4958345b5df46b678e0a00d2f488, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6e6dc26868ad3fa43882bb70636bdc34, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3896eb6879e3bd1499e4198535708497, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b721cd19c0e58294db7af24990bd285d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 028da8a9f0d356f43b716a7ea3e32d74, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d2696ae97c237eb4a92d4e87fe53de7f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: bf28dd1a4434b7642b0351edee6e59b0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 85618f5a5f2521d4e80de4a681cd0014, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ce48018ae1dd00c44b847d171f991cdf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 527d8d6bb4ae33e47b3b72c64990e151, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 17685c7b27ab9bd4ab6e699c65537cc9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5d71889b33ad75342a54b55e0123a3cb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 85d892cb9a6f8e747ae42e69fca713bd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 458f9e3cc3b28b146a9e2b08f7471b79, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 39c66cac100cd224bba5fee3b58f22d4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 14336cdc8453b5b4dae55299e0937306, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 15b4930d7ea534d4f8bccdf753932140, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 83d0790d99c31664a855582404c0eff5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ef310d2da6a8eac46923a9c5be85b60a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ea2f915dac7586a4c9d687d8a5c0990a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4c3af67d56e20434d9f552af5d446b11, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dbe960dd69e2c59498773fd1620cd0b1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c4e20a0e36097f548921a566809ebd59, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 795f272e24af5d5429f16afdde7fdf02, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e32f347ece2ee8749a18cafe32b1d5b5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e148430f69c44744789056f56054c830, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6ca8096f557bc094bbdd9bff9588f49e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5aa2137feef37c840a91ff6049cecc16, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0e02ac8f66d5a784dbdd013fd0a54048, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 44b83eafd86250c4ba1dcaebef5d2513, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 134
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 205
+  Script: {instanceID: 0}
+- Class: 221
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/E-ZombieWolf.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/E-ZombieSpider.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/PseudoFinished/E-BossRevil.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/E-ZombieBear.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/PseudoFinished/E-CutterFlamethrower.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/NorthTownHolder.txt
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/PseudoFinished/E-BossMissNature.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/E-ZombieSpiderMini.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/Basic/E-ZombieScientist.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/PseudoFinished/E-HunterMaleGarandNorthtown.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/E-ZombieQBGirlfriend.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/PseudoFinished/E-BossYeti.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/E-ZombieRat.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/Basic/E-ZombieMilitary.prefab
+- Assets/Bundles/EnemiesBundle/PerCity/Enemies/Moving/PseudoFinished/E-JoanCompanion.prefab
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/aldaengine
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/basecityofsun
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/basenorthtown
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/basespringfield

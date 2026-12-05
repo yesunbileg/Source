@@ -1,0 +1,170 @@
+ManifestFileVersion: 0
+CRC: 1579754039
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a0d416a818e4087fbfed9e5933dbf822
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 34fc6b0c7279d07342d4e8ef75e3ebc9
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0e7eca22a8c3f534a9da1a83ee3e9013, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6d9f5a03edf54c54cbf4c1208a63e290, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 449d4134791c30147916c5e4367c4907, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d3f0d489af3139c4294ddb6dbee50697, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4a30e789ef4f60843b4126b64a1495a9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fbae26b9e3dedb8418f2ccce83e8a085, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e348860a8e53dd54bb19e3911cb1e37e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: bebd239ad5fcff44dacdc4e7e5259acf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ac62e9daf873ac14a8b6a3b8ebda3b8a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 17685c7b27ab9bd4ab6e699c65537cc9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ba88afbb2c2126041aa9138ee55c527f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 458f9e3cc3b28b146a9e2b08f7471b79, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0779993d2afde5942b12e63333696a6d, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 134
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 221
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Colt1911.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Ak47GoldenEdition.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Bucket.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Vector.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/RocketLauncher_AO.png
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop M416.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop M24.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Vintorez.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-LaserPistol.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Vintorez_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/M416_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-M24.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Vector.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-RocketLauncher.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-M24.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Kar Golden.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Remington870.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-M416.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-RocketLauncher.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/AK47GoldDefaultSight.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Kark98Golden.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Shovel2Iron.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Colt1911_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/Remington870DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/M416DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-M4A1.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Kark3000.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-LaserPistol.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Shovel2Iron.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop RocketLauncher.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-GrenadeLauncher.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/Kar98GoldDefaultSight.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop M24.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Remington870_AO.png
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop LaserPistol.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Shovel1_AO.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop LaserPistol.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Colt1911.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Ak47GoldenEdition.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Remington870.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/AKOrnamental_AO.png
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop RocketLauncher.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Kar3000.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Kark3000.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-AK47Golden.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/PPSH41_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Kark3000.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-PPsh41.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop PPSh41.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/VectorDefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Bucket_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/LaserPistol_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-M416.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-BatAdvanced.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/M24_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-PPSh41.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Colt1911.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop BatAdvanced.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Vector_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Vintorez.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Ak47GoldenEdition.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop GrenadeLauncher.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Kar98_3000_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Colt.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/GrenadeLauncher_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Remington870.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop M4A1.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Remington870.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/M4A1_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Omerta_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/Kark3000DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Omerta.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-GrenadeLauncher.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Vintorez.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Omerta.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop M416.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Omerta.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Vector.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop GrenadeLauncher.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/BatAdvanced_AO.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop PPSh41.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Vintorez.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Bucket.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Kar Golden.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-M4A1.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Vector.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Kar98 Gold_AO.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop M4A1.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Kark98Golden.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Omerta.mat
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/aldaengine
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/basespringfield
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/nonsceneweaponswoodlands

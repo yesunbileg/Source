@@ -1,0 +1,101 @@
+ManifestFileVersion: 0
+CRC: 471695259
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 13d43650be13ef3143216ac93597eb19
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5636a1d7e1df64b53eefbe9e52ff1362
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 104
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 826a6a80228fc65489efdc3c676f23a6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0f8f0b919ecaee54aaaa42979079b284, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 983d17c1d441e7143bebbe304c0e50f2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 142e0c4265a7d4b4c8d3afda4d5b213d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6d9f5a03edf54c54cbf4c1208a63e290, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 15b6679336c128b459f37ee207e8c880, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d8d9a7496d04d546b85dc625ad7de7d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67396b280b34e1b429b36666d551f357, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d5aa8a382695d4b4eb953f811e25787a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 717ba659ba76ca24fa810acf1de53ad0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 96dda479a13570d4b9502c2b6e6fc52a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0b76a73abef97094cae7c6f4e1d23dd8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 85fdd69a43d565442900d69ef781851c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c94a425bcfe4afa47b279fe13219cf1e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dbdac06bdf884dd4886dc225defbfb5e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f05db47cf991c5e4792a9468e5e6c0f0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 15b4930d7ea534d4f8bccdf753932140, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 40dc9c0d748c9674ba8268450d0ee05e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: daee321d7cf4c494994e2423cef44028, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e32b5fdd87db6a143a4d0c1e9ad36996, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+- Class: 157
+  Script: {instanceID: 0}
+- Class: 196
+  Script: {instanceID: 0}
+- Class: 205
+  Script: {instanceID: 0}
+- Class: 220
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/_Scenes/Locations/GrindCity/Forest.unity
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/basegrindcity

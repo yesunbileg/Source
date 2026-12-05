@@ -1,0 +1,224 @@
+ManifestFileVersion: 0
+CRC: 983427084
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d75c4f270f904c0b0c42b1e051eed559
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 50af5e39147e207d55c4c5680ec1ab21
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 54
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 93e8dd394e92ee542a0f566db543bdc9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d45c3bd90de06c240bdbac59819289da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 343df13a5266b4e4aaff52470a866606, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 44f4949c97a0f1348b0ba98717a032de, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 469df80d5291f5a48aced7eb421904bc, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-BioNetCpu.prefab
+- Assets/_Sources/Materials/Scraps/WzCoreWarSpecularGold.mat
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/TortureTable.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/MrCoachStaff.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-DrySpiderCocoon.prefab
+- Assets/_Sources/Models/PickableItems/Ammo762mm_Advanced_Box.fbx
+- Assets/_Sources/Models/PickableItems/GasCan_Blue.FBX
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/SmithEmployeeCard.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-CjRobotCabin.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/ScrapSilver.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/OctomandersTail.prefab
+- Assets/_Sources/Models/Props/FirstAidKitBig.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/TradersHat.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/LockpickNormal.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/AlienHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/RadX.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/EnergyDrink.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-EyeOfDune.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-PeacockHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/GrenadeMk2.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-ToiletBrush.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/GrenadeFlashBang.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/FirstAidKit.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-RocketMask.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/UglyFaceFalseTeeth.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/BorisLeg.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/AndrewsSiringe.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/BruteTablets.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/BeanCan.prefab
+- Assets/_Sources/Models/PickableItems/Ammo762mm_Basic_Box.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-MrCoachStaff.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/StrongersCigar.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-HotelDuck.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-SpiderMotherHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Bandage.prefab
+- Assets/_Sources/Models/PickableItems/Book.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/RadXExtra.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/BorisWatches.prefab
+- Assets/_Sources/Models/PickableItems/PastaModel.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-FranksCap.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-UfoChip.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/EldersEyePatch.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/BookBible.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-SmithEmployeeCard.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-EldersPipe.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/RadioactiveEgg.prefab
+- Assets/_Sources/Models/PickableItems/Lockpick_Super_Droppable.FBX
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-BorisLeg.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-StrongersCigar.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/IronCleanerHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/GrenadeMk2Extra.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-DancingBoots.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-YetisClaw.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/EldersPipe.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/FranksCap.prefab
+- Assets/_Sources/Models/PickableItems/Ammo9mm_Basic_Box.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/DogCollar.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/TreasureMapSpringfield.prefab
+- Assets/_Sources/Models/Props/BeansModel.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-DogCollar.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-BlueCookies.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-BorisWatches.prefab
+- Assets/_Sources/Models/PickableItems/ScrapItems/IronScrap.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/BlueCookies.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/FirstAidBook.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-AndrewsSiringe.prefab
+- Assets/_Sources/Models/PickableItems/GasCan_Red.FBX
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-KillersCleaver.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/556ammoAdv.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/ScrapIron.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/UfoChip.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-IronCleanerHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/PeanutButter.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-OctomandersTail.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/BookSmallGuns.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-AmandasBearBag.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/KillersCleaver.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/GoatHead.prefab
+- Assets/_Sources/Models/PickableItems/Encyclopedia.FBX
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/ChuckDolls.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/BookPoetry.prefab
+- Assets/_Sources/Models/PickableItems/Ammo556mm_Basic_Box.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-Brainila.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/ShotgunAmmo.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/SuperSoldierEyeImplant.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/ShotgunAmmoAdv.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-SuperSoldierEyeImplant.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-HolyCross.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/GasCanBig.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/GasCanNormal.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-TradersHat.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/Brainila.prefab
+- Assets/_Sources/Models/PickableItems/Rad-X_Extra.FBX
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-MissNatureCore.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/TreasureMapWoodlands.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Vitamins.prefab
+- Assets/_Sources/Models/PickableItems/RedCanister.FBX
+- Assets/_Sources/Models/PickableItems/ScrapItems/SilverScrap.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-MayorsWig.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/ToiletBrush.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/ZombiePlantSeed.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-RocketFuelRegulator.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/AtomicBomb.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-YellowBioSecKaycard.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/TreasureMapCityOfSun.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/MissNatureCore.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/SpiderMotherHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/BioNetCpu.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/YellowBioSecKaycard.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-GoatHead.prefab
+- Assets/_Sources/Models/PickableItems/Ammo556mm_Advanced_Box.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-ChuckDolls.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/VincentsCutterTattoo.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/EyeOfDune.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/ScoutHandbookDroppable.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/MayorsWig.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/ScrapLeather.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/AmandasBearBag.prefab
+- Assets/_Sources/Materials/Scraps/WzCoreWarSpecularSilver.mat
+- Assets/Bundles/ItemsBundle/ItemsDroppable/MRE.prefab
+- Assets/_Sources/Models/PickableItems/Lockpick_Normal_Droppable.FBX
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-BeanCan.prefab
+- Assets/_Sources/Models/Props/FirstAidBookModel.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/Experiment626Guts.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-VincentsCutterTattoo.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/RevilJewels.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Meat.prefab
+- Assets/_Sources/Models/PickableItems/VitaminsModel.fbx
+- Assets/_Sources/Models/PickableItems/Peanut_Butter_Model.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-AceCard.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/9MmAmmo.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-RadioactiveEgg.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/PeacockHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/WaterBottle.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/CjRobotCabin.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/9MmAmmoAdvanced.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-AlienHead.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/LockpickSuper.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/TreasureMapNorthtown.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-EldersEyePatch.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-Experiment626Guts.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/DrySpiderCocoon.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-UglyFaceFalseTeeth.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/DancingBoots.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/ScrapGold.prefab
+- Assets/_Sources/Models/PickableItems/ScrapItems/GoldScrap.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/BookEncyclopedia.prefab
+- Assets/_Sources/Models/PickableItems/Ammo9mm_Advanced_Box.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Beans.prefab
+- Assets/_Sources/Models/PickableItems/BoomEnergy_Can.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/HolyCross.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/762ammo.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/RocketMask.prefab
+- Assets/_Sources/Models/Props/MREModel.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-RevilJewels.prefab
+- Assets/_Sources/Models/PickableItems/ScrapItems/LeatherScrap.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-ZombiePlantSeed.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/AceCard.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/GasRemains.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Pasta.prefab
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-AtomicBomb.prefab
+- Assets/_Sources/Models/Props/ShotgunAmmoModel.fbx
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/HotelDuck.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/556ammo.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/RocketFuelRegulator.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/762ammoAdv.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/Miniatures/YetisClaw.prefab
+- Assets/Bundles/ItemsBundle/ItemsDroppable/GrenadeStielhand.prefab
+- Assets/_Sources/Models/PickableItems/Bible.fbx
+- Assets/Bundles/ItemsBundle/MiniaturesMenuModel/MM-TortureTable.prefab
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/aldaengine
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base

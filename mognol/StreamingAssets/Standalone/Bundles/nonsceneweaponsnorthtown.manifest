@@ -1,0 +1,109 @@
+ManifestFileVersion: 0
+CRC: 1420159335
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cfb65cfbdc0aaca7d2a167569c4529c6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 7431e5586206ccb69774cc8d31cc4234
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0e7eca22a8c3f534a9da1a83ee3e9013, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 449d4134791c30147916c5e4367c4907, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 929c0975bd045b04fa0c760fd7807476, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d3f0d489af3139c4294ddb6dbee50697, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4a30e789ef4f60843b4126b64a1495a9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fbae26b9e3dedb8418f2ccce83e8a085, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: bebd239ad5fcff44dacdc4e7e5259acf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ac62e9daf873ac14a8b6a3b8ebda3b8a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 17685c7b27ab9bd4ab6e699c65537cc9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ba88afbb2c2126041aa9138ee55c527f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 458f9e3cc3b28b146a9e2b08f7471b79, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0779993d2afde5942b12e63333696a6d, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 134
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 221
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/Kark4000DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-AlienShotgun.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Kark4000.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop AlienShotgun.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Bottle.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop AlienRifle.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Alien_Shotgun_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Kar4000_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-ThorHammer.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-AlienRifle.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop AlienRifle.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Bottle_AO.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Bottle.mat
+- Assets/Bundles/WeaponsBundle/PerCity/NorthTownHolder.txt
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-AlienShotgun.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Kark4000.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/AlienDefaultSight.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop TrueThorHammer.mat
+- Assets/Testing/Daniel/ThorHammerMat/ThorHammer_01_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-AlienRifle.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-TrueThorHammer.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/AlienRifle_AO.png
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Kark4000.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Kar4000.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop ThorHammer.mat
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/aldaengine
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/basespringfield
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/nonsceneweaponswoodlands

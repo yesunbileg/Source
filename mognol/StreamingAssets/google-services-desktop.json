@@ -1,0 +1,57 @@
+{
+  "project_info": {
+    "project_number": "732886983348",
+    "firebase_url": "https://the-walking-zombie-2-86037800.firebaseio.com",
+    "project_id": "the-walking-zombie-2-86037800",
+    "storage_bucket": "the-walking-zombie-2-86037800.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732886983348:android:15408568dd8559addbade1",
+        "android_client_info": {
+          "package_name": "com.aldagames.zombieshooter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732886983348-i2r53fo7cab4qronbqfub3ffook8gqvt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aldagames.zombieshooter",
+            "certificate_hash": "18c59c8bcd2caac79925d6cebf65180dc3ad854b"
+          }
+        },
+        {
+          "client_id": "732886983348-krmqkb3rvfeigblqsvloanmg49149r4d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8G6HKp_CICRPq60EP7GRbQqV3P9G4w_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732886983348-krmqkb3rvfeigblqsvloanmg49149r4d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732886983348-sfhfoqkjg7387en9nlrs33mubkjtfasv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aldagames.zombieshooter",
+                "app_store_id": "1477794561"
+              }
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-5084454339603412~6568554884"
+    }
+  ],
+  "configuration_version": "1"
+}

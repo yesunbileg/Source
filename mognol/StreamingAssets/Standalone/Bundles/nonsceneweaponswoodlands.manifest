@@ -1,0 +1,572 @@
+ManifestFileVersion: 0
+CRC: 27650901
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 499b8d9ab4b005f38a6cf001b11e3c35
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 7e8bad7b5067417ba3a15289a5210305
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 54
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 96
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 186d3f60a45b41c4d8043572a0aca274, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30bc33901d5db014a88d7b19e4bb4c52, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c72c3161dfbfc8d47aba27a6891c7a39, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0e7eca22a8c3f534a9da1a83ee3e9013, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cef463a36259f0c41a610743a08fa5b0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 449d4134791c30147916c5e4367c4907, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a71d395446467ac42a5ebcf642cad81f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ea9441b458023fd489fd7e8216cc876b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1edc34c4766340c4b8a4f9da986435c7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fc2b84f452a00af44ab1ae5d3728b2ed, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe094e95be63a6e4aa6b2ccfd65a3400, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8349e546eb3033a4aaaf777a0d15639b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 71b47ea6ed8fc0c42beb425c01b3b860, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1b67f3375da0c37449519a958b3c6e6b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 94c3d9f7b99d56e4d8997d301831ebf6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4f8373187f2356941be249a5b4f2bb1c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3413da78c09b67047b7446ad62a1aae3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 71845688b0f5486479dbf8c77942703c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 10aece399f1cff244a56bf5001c57e2e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6df3494908d806b4289ccefc9fa3b4fd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 717ba659ba76ca24fa810acf1de53ad0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 229c1a6936e62b9419d7461250c24a0b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d3f0d489af3139c4294ddb6dbee50697, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4a30e789ef4f60843b4126b64a1495a9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b47e00b94e9f5ed4ca6d454fb8c040d0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fbae26b9e3dedb8418f2ccce83e8a085, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4850454aebb1ce4469ee59dc9d83d330, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6c3f916a80f73744b99fb225f18b7ff9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: bebd239ad5fcff44dacdc4e7e5259acf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ac62e9daf873ac14a8b6a3b8ebda3b8a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 17685c7b27ab9bd4ab6e699c65537cc9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ba88afbb2c2126041aa9138ee55c527f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2fda3eeba7280dd4ba7e215967bfa079, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: edf7183cad870054e95c032bf998894b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 458f9e3cc3b28b146a9e2b08f7471b79, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4298756c0dfb4c44eaf607af5753dd8a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7536527c2f045ec45abf844252741c7f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ce7dd08c14ab8d74a9d8de993e4dbec2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6127428c36ae3b0479996385ddeb6a69, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2be579cc146f25a43885595a664fac1b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8fdb9a0d331569245a90da56d5108ca4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0779993d2afde5942b12e63333696a6d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b8b387fd3b0be0746b6db5662f87e7aa, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6965708e27cddc14da260cc10a3aa248, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8f6f337f898b4524f906619bf16880d5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ed6b8abfc9dbe6541b17df6c6061ad5a, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 134
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 221
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 23.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/IronSight_C.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Stg44.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 12.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 1.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Pitchfork_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 7.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/MP5DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Trails/TrailFpsShotgun.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Minigun.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/MinigunDefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  13.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Kark98.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Knife.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Pan.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Hands/Arms_Healed_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Glock17_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-M1Garand.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/PickupTruck_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/M1GarandDefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/STG44_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Holo_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Hands/Arms_Empty_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 17.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Ak47.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  12.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Minigun.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/SpringfieldSniperStationary_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  6.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Pitchfork.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Casings/3RevolverCasing.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Bat_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/Lada_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-WallMeleeImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_A_02_SHOP.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Glock17.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/NoSkin/WzGunShineOnTop_CS_AbandonedFactory.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Springfield1903Sniper.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/Stationary/W-DancingDestroyerStationary.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Sten2000.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/Buggy_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  15.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 27.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-BM16.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/DancingDestroyer_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 20.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/PlayerModels/Hands/HandsBitten.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Chainsaw.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Trails/TrailTps.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Hands/Arms_Bitten_AO.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Kark98.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 22.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkinDEFAULT
+  3.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-AK47.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSTATIONARY.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Kark98.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Axe.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinRedDot_A_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-SwampImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 23.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Shovel1Old.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/Holo_A.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinRedDot_B.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/RedDot_A.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Bat.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  23.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop WinchesterM1912.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/PlayerModels/Leg/LegHolder.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/Stationary/W-AaGunStationary.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Canted_ASight.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 27.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/AK_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  25.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 3.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  14.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Base/SawProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/IronSight_C_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 28.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkinDEFAULT
+  2.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkinDEFAULT
+  3.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Base/ElectircProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_B_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkinGolden.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/QBGirlfriendExplosion_FX.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunCanted.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin LAVA.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/Stationary/W-Springfield1903SniperStationary.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop MP5.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Particles/GunFireSparks.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 13.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Sten.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/StielHandGrenadeProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/PineappleGrenade.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Muzzle/RifleMuzzle.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/PulseGrenadeProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/BM16_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Casings/5M1GarandMagazine.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop MP5.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop BM16.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 19.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  9.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinCantedSight_A_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Blood/1BloodSplat_Body_Large.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopNOSKIN.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/Stationary/WzFakeOnTop MachineGun.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Sten.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinCantedSight_B.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-STG44.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Casings/1SmallCasing.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/FatboyExplosion_FX.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/Mk2ExtraGrenadeProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/RedDot_ASight.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Axe.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/RedDot_C.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/Truck_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Muzzle/RifleTpsMuzzle.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/Stationary/W-MortarStationary.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/IronSight_02_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkinDEFAULT
+  1.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-SMGRaptor.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Springfield1903Sniper.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Ak47.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/BulletType/GrenadeLauncherProjectile.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Glock17.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/Sten2000DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  19.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  26.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-M1Garand.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Casings/2BigCasing.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunshineOnTopSkinLAVA.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/SnowGrenade.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Hands/W-HandsDefault.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 26.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/BulletType/BoltProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/SMG_Raptor_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkinDEFAULT
+  2.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop BM-16.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 2.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-WoodImpact.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-MP5.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  28.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  20.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunCanted_B.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinRedDot_B_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/FlashGrenade_FX.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Weapons/WeaponsAction/Boost/WA-Boost.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/Bike_AO.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/Stationary/WzFakeOnTop StatSpringfield1903Sniper.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Muzzle/LaserBlueMuzzle.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Casings/4ShotgunCasing.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 4.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/PoliceCar_AO.png
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop SMGRaptor.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  30.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Holo_C_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/SMGRaptorDefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_C_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinHolo_A.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop WinchesterM1912.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 15.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunRedDot_B.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 4.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/Canted_A.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/HeavyMachineGun_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-SnowImpact.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Kar98k.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  2.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/FlashBangGrenadeProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Knife_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/RedDot_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/NoSkin/WzGunShineOnTopThorHammer.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 26.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Springfield_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinHolo_B.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  29.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 21.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 10.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinHolo_C.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Holo_BSight.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 6.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/M1Garand_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/Holo_C.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 19.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinRedDot_A.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-GlassImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 13.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 17.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 12.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-SMGRaptor.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 29.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 16.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinCantedSight_B_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Base/BaseProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Hands/Legs_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/PlayerModels/Hands/HandsHealed.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Pitchfork.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 5.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-DefaultImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-GrassDirtImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/MP5_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Bat.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 18.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-WaterImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/DancingDestroyerCar_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-ConcreteImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunshineOnTopSHOPSkinLAVA.mat
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop M1Garand.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Axe_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Canted_B_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/RedDot_B_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Holo_ASight.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_B.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/Explosion_NailBomb.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSkinSHOPDEFAULT
+  3.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Winchester_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-WinchesterM1912.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Trails/TrailFps.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Trails/TrailFpsWhite.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunCanted_C.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Glock17.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Muzzle/RocketLauncherMuzzle.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Shovel1Old.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinCantedSight_C_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 2.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/IronSight_B_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/Stg44DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinHolo_A_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Sten_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Blood/1BloodSplat_Body.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  1.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunshineOnTopSHOPGolden.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/RedDot_B.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinRedDot_C_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 25.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_A_01.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinCantedSight_C.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunHolo_B.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/Canted_C.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  17.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 30.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/Explosion_Snow.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunshineOnTopSHOPSkin
+  24.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_C.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Weapons/WeaponsAction/Throwable/WA-Throwable.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Pan_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinRedDot_C.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Glock17.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  21.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/Kark98DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Trails/TrailTpsLaser.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/RedDot_BSight.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Stg44.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Holo_CSight.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/Mk2GrenadeProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/Explosion_Medium_Pulse.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 11.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunHolo_C.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 10.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  10.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSkinSHOPDEFAULT
+  1.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Sights/AK47DefaultSight.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-MP5.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_A_01_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunRedDot.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinIronSight_A_02.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/HyperTruck_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Winchester.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 9.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Base/SonicWaveProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  22.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop SMGRaptor.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 14.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  27.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/WinterMustang_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunshineOnTopSkin 24.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Weapons/WeaponsAction/Healing/WA-Medical.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 8.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 16.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 22.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Springfield1903Sniper.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Sten.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/Stationary/WzFakeOnTop Mortar.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/ExplosionStandard.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/Explosion_Barrel.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Holo_B_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/HelicopterUH_1D_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/PlayerModels/Hands/HandsDefaultCutscene.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Stg44.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Canted_C_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Base/FlameProjectile.prefab
+- Assets/_Sources/Materials/FakeMaterials/OnTop/Stationary/WzFakeOnTop AAGun.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/IronSight_A.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 6.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkinDEFAULT
+  1.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 21.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Shovel2_AO.png
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/W-Ak47.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/BulletType/RocketProjectile.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 30.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop M1Garand.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  7.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Knife.prefab
+- Assets/_Sources/Materials/FakeMaterials/Shop/WzShopOnTop Minigun.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/GUT_50_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/ExplosionElectric.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/IronSight_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Canted_BSight.png
+- Assets/_Sources/Materials/FakeMaterials/OnTop/WzFakeOnTop Minigun.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Canted_CSight.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinHolo_B_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  8.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinHolo_C_SHOP.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 8.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/Holo_B.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/AAGun_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Trails/TrailTpsWhite.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Canted_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSkinSHOPDEFAULT
+  2.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 29.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Base/BaseProjectileLaser.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 9.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 20.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-MetalImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/Canted_B.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/MiniGun_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Sights/IronSight_B.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 15.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Blood/2BloodSplat_Head.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/PlayerModels/Hands/HandsDefault.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 24.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/PlasmaGrenadeProjectile.prefab
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Projectile/Stationary/W-MachineGunStationary.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 25.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/NoSkin/WzGunShineOnTop.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 18.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  3.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-BM16.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Impacts/I-SandImpact.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Chainsaw_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunRedDot_C.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Blood/2BloodSplat_Head_Large.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/SightsLasers/WzLaserGunHolo.mat
+- Assets/Bundles/WeaponsBundle/PerCity/MenuWeapons/MW-Springfield1903.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 5.mat
+- Assets/_Sources/Materials/FakeMaterials/OnTop/Stationary/WzFakeOnTop DancingDestroyer.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Chainsaw.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Particles/GunFireSmoke.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  4.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 3.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  11.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 14.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Sights/WzGunShineOnTopSkinCantedSight_A.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  16.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Trails/TrailFpsLaserBlue.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Projectiles/Explosion/StandaloneGrenade/RugbyGrenade.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Cars/Hummer_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/Kar98k_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/RedDot_C_AO.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/Pool/Explosions/Explosion_Medium_Plasma.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  5.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/NoSkinGolden/WzGunshineOnTopGolden.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/AO/Weapons/RedDot_CSight.png
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 7.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/Shop/WzGunShineOnTopSHOPSkin
+  18.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/WzGunShineOnTopSkin 1.mat
+- Assets/Bundles/WeaponsBundle/PerCity/Weapon/Melee/W-Pan.prefab
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 11.mat
+- Assets/Bundles/WeaponsBundle/NonPerCity/NonPool/Skins/InGame/WzGunShineSkin 28.mat
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/aldaengine
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base

@@ -1,0 +1,68 @@
+ManifestFileVersion: 0
+CRC: 2406733613
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: aaffbc3d5cc8ca471f86d7180dbcb45c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 648f1e4c7e221d7c3a7ddbf25f04477c
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+- Class: 104
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0f8f0b919ecaee54aaaa42979079b284, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 142e0c4265a7d4b4c8d3afda4d5b213d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 67396b280b34e1b429b36666d551f357, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d5aa8a382695d4b4eb953f811e25787a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 96dda479a13570d4b9502c2b6e6fc52a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 85fdd69a43d565442900d69ef781851c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f05db47cf991c5e4792a9468e5e6c0f0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 40dc9c0d748c9674ba8268450d0ee05e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: daee321d7cf4c494994e2423cef44028, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 61f623adefe43eb4d85d501d5f0a027b, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 157
+  Script: {instanceID: 0}
+- Class: 196
+  Script: {instanceID: 0}
+- Class: 238
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/_Scenes/Locations/Void.unity
+Dependencies:
+- C:/Dev/unityProjects/WalkingZombie2New/AssetBundles/Standalone/Bundles/base
